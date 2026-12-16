@@ -1,4 +1,4 @@
 # My Profile
-Name: TS
-University: ULBS
-Favourite language: C++
+Name: VS
+University: ULBS Inginerie
+Favourite Language: C++
