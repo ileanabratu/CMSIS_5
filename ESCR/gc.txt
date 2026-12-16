@@ -1,0 +1,4 @@
+#My Profile
+Name: G C
+University: ULBS Sibiu
+Favorite language: C#
